@@ -8,7 +8,7 @@
 * Instructions to install git on Linux, macOS, and Windows can be found here: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 
 ## Setting up this repository on your computer
-* Open Git Bash and create a new folder on your computer, using `mkdir summer-web-21`
+* Open the Terminal in your project's location if you're using Mac or Linux. Windows users can open Git Bash which is a terminal installed along with Git(Right-click and click on Git Bash here).
 * Clone the repository using `git clone https://github.com/SarthakJha/IECSE-Web-Summer-21.git`
 * Move to this directory using `cd IECSE-Web-Summer-21`
 
