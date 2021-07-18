@@ -89,8 +89,14 @@ Make sure you learn and understand all the concepts below.
 * [useState](https://www.youtube.com/watch?v=O6P86uwfdR0&list=PLZlA0Gpn_vH8EtggFGERCwMY5u5hOjf-h&index=1)
 * [useEffect](https://www.youtube.com/watch?v=0ZJgIjIuY7U&list=PLZlA0Gpn_vH8EtggFGERCwMY5u5hOjf-h&index=2)
 
-**Do not just watch, you should code along.
-We will be giving you a task soon so be prepared.**
+## Demo
+* Clone the repo and head over to the demo folder
+* Run `npm install` to install all the dependencies
+* Run `npm start` to run the demo
+* Read and understand every file in src
+* Play around and experiment
+
+## Do not just watch, you should code along. We will be giving you a task soon so be prepared.
 
 
 
