@@ -84,6 +84,7 @@ Make sure you learn and understand all the concepts below.
 * [State](https://www.youtube.com/watch?v=4ORZ1GmjaMc)
 * [Lifecycle Methods](https://www.youtube.com/watch?v=qnN_FuFNq2g&list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3&index=22) (22,23,24)
 * [Event Handling](https://reactjs.org/docs/handling-events.html)
+* [Conditional Rendering](https://www.youtube.com/watch?v=7o5FPaVA9m0)
 * [Functional vs Class components](https://www.youtube.com/watch?v=wwl6iH5D0LU)
 * [useState](https://www.youtube.com/watch?v=O6P86uwfdR0&list=PLZlA0Gpn_vH8EtggFGERCwMY5u5hOjf-h&index=1)
 * [useEffect](https://www.youtube.com/watch?v=0ZJgIjIuY7U&list=PLZlA0Gpn_vH8EtggFGERCwMY5u5hOjf-h&index=2)
