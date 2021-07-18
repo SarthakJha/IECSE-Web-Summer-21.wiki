@@ -19,14 +19,27 @@ undefined
 ```
 
 ## Postman
-Postman is a software that allows you to manage and test your calls to an API without having to write a fully implemented frontend code for the same. This tool is an absolute time saver when it comes to debugging your routes.
+Postman is software that allows you to manage and test your calls to an API without having to write a fully implemented frontend code for the same. This tool is an absolute time saver when it comes to debugging your routes.
 
 [Download Link](https://www.postman.com/downloads/)
 
-## VSCode / Any IDE of your choice
-You are free to use any IDE that you'd like to use, and it has no say whatsoever in the processing of your code. However, a lot of IDEs offer autocompletion features that let your working with third-party packages easier.
+## VSCode
+You are free to use any IDE that you'd like to use, and it has no say whatsoever in the processing of your code. However, a lot of IDEs offer autocompletion features that let your working with third-party packages easier. We recommend using vs code.
 
 [VS Code](https://code.visualstudio.com/download)
+
+## Revision
+* Make sure to go through the [Winter Bootcamp repo](https://github.com/AKh-47/IECSE-Web-Winter-20/wiki/Week-0)
+#### Vanilla JS
+
+The language that all the frameworks we'll be using during the course of this project are based on JavaScript. Vanilla JS is the term used for applications that use just JavaScript, and no other libraries on top of it. Following are some links to getting familiarity with the language. Go through them while you install all the above-mentioned software.
+* [Baiscs](http://jsforcats.com/)
+* [DOM Manipulation](https://www.theodinproject.com/paths/foundations/courses/foundations/lessons/dom-manipulation)
+* [Promises](https://javascript.info/promise-basics)
+
+
+
+
 
 
 
