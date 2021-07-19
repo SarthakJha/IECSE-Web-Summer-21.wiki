@@ -1,7 +1,7 @@
 You will need to install the following applications to get started with your base course in Summer Web 21.
 
 ## Node.js and npm:
-Node.js is a runtime library that lets you run JavaScript outside of your browser. JavaScript is the language that is interpreted by a browser when it loads up a webpage. A lot of the fancy features you see on the web which involve user interaction utilize javascript written code. Node.Js lets you use this language outside of just your browser's Dev Tools console. NPM or Node Package Manager as you guessed it allows you to manage and install user-defined libraries from a vast collection of packages registered.
+Node.js is a runtime environment that lets you run JavaScript outside of your browser. JavaScript is the language that is interpreted by a browser when it loads up a webpage. A lot of the fancy features you see on the web which involve user interaction utilize javascript written code. Node.Js lets you use this language outside of just your browser's Dev Tools console. NPM or Node Package Manager as you guessed it allows you to manage and install user-defined libraries from a vast collection of packages registered.
 
 [Download Link](https://nodejs.org/en/download/)
 
